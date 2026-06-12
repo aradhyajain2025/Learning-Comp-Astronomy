@@ -1,0 +1,12 @@
+name = "Some Star" #some star name
+mass_earth = 0.692 #mass of the star in terms of Earth's mass (float)
+radius_earth = 0.85 #radius of the star in terms of Earth's radius (float)
+discovery_year = 1995 #year the star was discovered (int)
+is_habitable = False #whether the star is habitable or not (boolean)
+flux = complex(1.5 , 0.5) #flux of the star (complex number)
+print(type(mass_earth))         
+print(f"{name} discovered in {discovery_year}")
+print(f"Mass: {mass_earth} M_earth")
+print(f"Radius: {radius_earth} R_earth")
+print(f"Is Habitable: {is_habitable}")
+print(f"Flux: {flux}")
